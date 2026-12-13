@@ -26,3 +26,13 @@ Then open http://localhost:8080. No build step, no network: plain static files, 
 - `screenshots/` — browser renders from the game's `?shot=` scenes in `shots.json`
 
 Licensed under the MIT License.
+
+## Screenshots
+
+![The Ninth Bell — Cover](screenshots/1-cover.jpg)
+
+![The Ninth Bell — Map](screenshots/2-map.jpg)
+
+![The Ninth Bell — Reward](screenshots/3-reward.jpg)
+
+![The Ninth Bell — Boss](screenshots/4-boss.jpg)
